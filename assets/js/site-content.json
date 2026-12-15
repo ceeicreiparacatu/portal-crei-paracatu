@@ -521,15 +521,15 @@
       "destaque": true
     },
     {
-      "nome": "Cíntia Afonso Elias",
+      "nome": "Vaneide ",
       "cargo": "Psicóloga",
-      "iniciais": "CE",
+      "iniciais": "VV",
       "email": "cintia.elias@educacao.mg.gov.br"
     },
     {
-      "nome": "Maria do Carmo Luiz",
+      "nome": "Eliane ",
       "cargo": "Professora de Educação Básica",
-      "iniciais": "ML",
+      "iniciais": "EE",
       "email": "maria.carmoluiz@educacao.mg.gov.br"
     },
     {
@@ -557,12 +557,6 @@
       "cargo": "Equipe SAI da SRE Paracatu",
       "iniciais": "RO",
       "email": "roseni.oliveira.silva@educacao.mg.gov.br"
-    },
-    {
-      "nome": "Valquíria Aparecida",
-      "cargo": "Equipe SAI da SRE Paracatu",
-      "iniciais": "VA",
-      "email": "valquiria.aparecida.barbosa@educacao.mg.gov.br"
     }
   ]
 }
