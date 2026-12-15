@@ -1,4 +1,4 @@
-// Atualizado pelo Painel Administrativo CREI Paracatu em 15/12/2026, 20:05:42
+// Atualizado pelo Painel Administrativo CREI Paracatu em 15/12/2026, 20:06:45
 window.CREI_DATA = {
   "meta": {
     "versao": "2.0",
@@ -375,6 +375,12 @@ window.CREI_DATA = {
       "area": "Matemática",
       "subtitulo": "Obras aprovadas · PNLD Ensino Médio 2026",
       "imagem": "assets/images/pnld-matematica.png",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vR5EMRZLivwE4xGX-KS9_cEdjNQHU5WUiVLwDYA8GCVV4A39Q1BJ0YDs2SsdJHGUrwA4IlSPrudoSs1/pub"
+    },
+    {
+      "area": "teste",
+      "subtitulo": "Obras aprovadas · PNLD",
+      "imagem": "assets/images/uploads/img-1797375991318-welcome-google-classroom-header-colorful-cartoon-illustrative-style.jpg",
       "url": "https://docs.google.com/document/d/e/2PACX-1vR5EMRZLivwE4xGX-KS9_cEdjNQHU5WUiVLwDYA8GCVV4A39Q1BJ0YDs2SsdJHGUrwA4IlSPrudoSs1/pub"
     }
   ],
