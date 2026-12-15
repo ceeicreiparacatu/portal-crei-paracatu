@@ -1,4 +1,4 @@
-// Atualizado pelo Painel Administrativo CREI Paracatu em 15/12/2026, 20:12:54
+// Atualizado pelo Painel Administrativo CREI Paracatu em 15/12/2026, 20:38:27
 window.CREI_DATA = {
   "meta": {
     "versao": "2.0",
@@ -534,28 +534,34 @@ window.CREI_DATA = {
       "destaque": true
     },
     {
-      "nome": "Vaneide ",
+      "nome": "Vaneide Coimbra",
       "cargo": "Psicóloga",
-      "iniciais": "VV",
-      "email": "cintia.elias@educacao.mg.gov.br"
+      "iniciais": "VC",
+      "email": "vaneide.coimbra@educacao.mg.gov.br"
     },
     {
-      "nome": "Eliane ",
+      "nome": "Eliane Silva",
       "cargo": "Professora de Educação Básica",
-      "iniciais": "EE",
-      "email": "maria.carmoluiz@educacao.mg.gov.br"
+      "iniciais": "ES",
+      "email": "eliane.silva752@educacao.mg.gov.br"
     },
     {
-      "nome": "Maraísa Santos",
+      "nome": "Jerusa Vieira",
       "cargo": "Especialista da Educação Básica",
-      "iniciais": "MS",
-      "email": "maria.santos@educacao.mg.gov.br"
+      "iniciais": "JV",
+      "email": "jerusa.vieira@educacao.mg.gov.br"
     },
     {
       "nome": "Assistente Técnico Educacional",
       "cargo": "Equipe Técnica — CREI Paracatu",
       "iniciais": "AT",
       "email": "ceei.creiparacatu@educacao.mg.gov.br"
+    },
+    {
+      "nome": "Jean Victor Caetano Pinheiro",
+      "cargo": "Psicólogo",
+      "iniciais": "JP",
+      "email": "jean.caetano@educacao.mg.gov.br"
     }
   ],
   "equipeSAI": [
