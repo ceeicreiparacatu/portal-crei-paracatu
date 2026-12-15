@@ -107,17 +107,72 @@
     "equipe-contato.html": []
   },
   "paginasBusca": [
-    { "titulo": "Início — Portal CREI Paracatu", "desc": "Página principal do Centro de Referência em Educação Inclusiva de Paracatu.", "url": "index.html", "categoria": "Página" },
-    { "titulo": "Conceitos e Legislações", "desc": "Acesso ao Marco Legal, Panorama Conceitual e Publicações e Modelos de Documentos.", "url": "conceitos-legislacoes.html", "categoria": "Página" },
-    { "titulo": "Marco Legal da Educação Inclusiva", "desc": "Linha do tempo interativa com Constituição, LDB, LBI, Decreto 7.611/2011, BNCC e SEE/MG.", "url": "marco-legal.html", "categoria": "Página" },
-    { "titulo": "Panorama Conceitual (Glossário A–Z)", "desc": "Definições-chave sobre AEE, PEI, PAEE, TEA, Libras, Tecnologia Assistiva e mais.", "url": "panorama-conceitual.html", "categoria": "Página" },
-    { "titulo": "Publicações e Modelos de Documentos", "desc": "Pareceres, guias de adaptação curricular, formulários de avaliação funcional e roteiros de PEI/PDI.", "url": "publicacoes-modelos.html", "categoria": "Página" },
-    { "titulo": "Formação Continuada", "desc": "Cursos, oficinas, webinários e inscrições no Curso Plano de Desenvolvimento Individual (PDI).", "url": "formacao-continuada.html", "categoria": "Página" },
-    { "titulo": "Comunidade Colaborativa", "desc": "Espaço de partilha com Recursos Didáticos, Tecnologias Assistivas e Boas Práticas.", "url": "comunidade.html", "categoria": "Página" },
-    { "titulo": "Recursos Didáticos — PNLD 2026", "desc": "Obras aprovadas pelo PNLD Ensino Médio 2026 nas 6 áreas do conhecimento.", "url": "recursos-didaticos.html", "categoria": "Página" },
-    { "titulo": "Tecnologias Assistivas", "desc": "PDF Prancha de Comunicação Assistiva e videoteca da terapeuta ocupacional Miryam Pelosi.", "url": "tecnologias-assistivas.html", "categoria": "Página" },
-    { "titulo": "Boas Práticas", "desc": "Experiências reais e inspiradoras promovidas nas escolas da rede pública.", "url": "boas-praticas.html", "categoria": "Página" },
-    { "titulo": "Equipe e Contato", "desc": "Contatos da equipe CREI Paracatu, Equipe SAI da SRE Paracatu, formulário e mapa.", "url": "equipe-contato.html", "categoria": "Página" }
+    {
+      "titulo": "Início — Portal CREI Paracatu",
+      "desc": "Página principal do Centro de Referência em Educação Inclusiva de Paracatu.",
+      "url": "index.html",
+      "categoria": "Página"
+    },
+    {
+      "titulo": "Conceitos e Legislações",
+      "desc": "Acesso ao Marco Legal, Panorama Conceitual e Publicações e Modelos de Documentos.",
+      "url": "conceitos-legislacoes.html",
+      "categoria": "Página"
+    },
+    {
+      "titulo": "Marco Legal da Educação Inclusiva",
+      "desc": "Linha do tempo interativa com Constituição, LDB, LBI, Decreto 7.611/2011, BNCC e SEE/MG.",
+      "url": "marco-legal.html",
+      "categoria": "Página"
+    },
+    {
+      "titulo": "Panorama Conceitual (Glossário A–Z)",
+      "desc": "Definições-chave sobre AEE, PEI, PAEE, TEA, Libras, Tecnologia Assistiva e mais.",
+      "url": "panorama-conceitual.html",
+      "categoria": "Página"
+    },
+    {
+      "titulo": "Publicações e Modelos de Documentos",
+      "desc": "Pareceres, guias de adaptação curricular, formulários de avaliação funcional e roteiros de PEI/PDI.",
+      "url": "publicacoes-modelos.html",
+      "categoria": "Página"
+    },
+    {
+      "titulo": "Formação Continuada",
+      "desc": "Cursos, oficinas, webinários e inscrições no Curso Plano de Desenvolvimento Individual (PDI).",
+      "url": "formacao-continuada.html",
+      "categoria": "Página"
+    },
+    {
+      "titulo": "Comunidade Colaborativa",
+      "desc": "Espaço de partilha com Recursos Didáticos, Tecnologias Assistivas e Boas Práticas.",
+      "url": "comunidade.html",
+      "categoria": "Página"
+    },
+    {
+      "titulo": "Recursos Didáticos — PNLD 2026",
+      "desc": "Obras aprovadas pelo PNLD Ensino Médio 2026 nas 6 áreas do conhecimento.",
+      "url": "recursos-didaticos.html",
+      "categoria": "Página"
+    },
+    {
+      "titulo": "Tecnologias Assistivas",
+      "desc": "PDF Prancha de Comunicação Assistiva e videoteca da terapeuta ocupacional Miryam Pelosi.",
+      "url": "tecnologias-assistivas.html",
+      "categoria": "Página"
+    },
+    {
+      "titulo": "Boas Práticas",
+      "desc": "Experiências reais e inspiradoras promovidas nas escolas da rede pública.",
+      "url": "boas-praticas.html",
+      "categoria": "Página"
+    },
+    {
+      "titulo": "Equipe e Contato",
+      "desc": "Contatos da equipe CREI Paracatu, Equipe SAI da SRE Paracatu, formulário e mapa.",
+      "url": "equipe-contato.html",
+      "categoria": "Página"
+    }
   ],
   "marcoLegal": [
     {
@@ -331,21 +386,82 @@
       "viewUrl": "https://drive.google.com/file/d/1y0LlsVcZFVFwLiRYD-lHyYSwVDtO6gRL/view"
     },
     "canaisReferencia": [
-      { "nome": "Canal Miryam Pelosi (YouTube)", "url": "https://www.youtube.com/@MiryamPelosi" },
-      { "nome": "Manual da Brincadeira (YouTube)", "url": "https://www.youtube.com/c/ManualdaBrincadeira" }
+      {
+        "nome": "Canal Miryam Pelosi (YouTube)",
+        "url": "https://www.youtube.com/@MiryamPelosi"
+      },
+      {
+        "nome": "Manual da Brincadeira (YouTube)",
+        "url": "https://www.youtube.com/c/ManualdaBrincadeira"
+      }
     ],
     "videos": [
-      { "id": "Ow2hXWufVE0", "titulo": "O que é Comunicação Alternativa", "categoria": "Fundamentos", "desc": "Introdução aos conceitos e objetivos da Comunicação Aumentativa e Alternativa (CAA)." },
-      { "id": "ufy5bny15Zo", "titulo": "Pranchas de Comunicação — Parte 1", "categoria": "Pranchas", "desc": "Como planejar e organizar pranchas de comunicação adequadas ao perfil do estudante." },
-      { "id": "MMaA2M9U9Hk", "titulo": "Pranchas de Comunicação — Parte 2", "categoria": "Pranchas", "desc": "Continuação com orientações práticas de uso e adaptação de pranchas no cotidiano." },
-      { "id": "9l7cpiXvriA", "titulo": "Comunicação Alternativa: Primeiros Passos (Prancha)", "categoria": "Pranchas", "desc": "Orientações iniciais para começar a construir e aplicar pranchas de comunicação." },
-      { "id": "iHLFmxi3qEM", "titulo": "Comunicação Alternativa na Escola: Baixa Tecnologia", "categoria": "Baixa Tecnologia", "desc": "Recursos acessíveis e de baixo custo para promover participação imediata em sala de aula." },
-      { "id": "yK4sIysolrU", "titulo": "Comunicação Alternativa na Escola: Alta Tecnologia", "categoria": "Alta Tecnologia", "desc": "Uso de dispositivos eletrônicos, aplicativos e sistemas digitais de comunicação." },
-      { "id": "TdEKGuhzNgg", "titulo": "Comunicação Alternativa com Computador", "categoria": "Alta Tecnologia", "desc": "Estratégias e recursos para mediação comunicativa utilizando computadores." },
-      { "id": "pVhW9Jia8B4", "titulo": "Comunicação Alternativa: Uso de Tablets", "categoria": "Alta Tecnologia", "desc": "Como incorporar tablets e aplicativos acessíveis na rotina pedagógica." },
-      { "id": "77QQny0BmqU", "titulo": "Como utilizar o software Prancha Fácil", "categoria": "Softwares & Portais", "desc": "Tutorial passo a passo para criação de pranchas digitais com o Prancha Fácil." },
-      { "id": "7XVNIBjmIKg", "titulo": "Como utilizar o Portal ARASAAC", "categoria": "Softwares & Portais", "desc": "Navegação e download gratuito de pictogramas e materiais no Portal ARASAAC." },
-      { "id": "Nur12zHeO-E", "titulo": "Como utilizar o Picto4me", "categoria": "Softwares & Portais", "desc": "Criação colaborativa de pranchas de comunicação com pictogramas no Picto4me." }
+      {
+        "id": "Ow2hXWufVE0",
+        "titulo": "O que é Comunicação Alternativa",
+        "categoria": "Fundamentos",
+        "desc": "Introdução aos conceitos e objetivos da Comunicação Aumentativa e Alternativa (CAA)."
+      },
+      {
+        "id": "ufy5bny15Zo",
+        "titulo": "Pranchas de Comunicação — Parte 1",
+        "categoria": "Pranchas",
+        "desc": "Como planejar e organizar pranchas de comunicação adequadas ao perfil do estudante."
+      },
+      {
+        "id": "MMaA2M9U9Hk",
+        "titulo": "Pranchas de Comunicação — Parte 2",
+        "categoria": "Pranchas",
+        "desc": "Continuação com orientações práticas de uso e adaptação de pranchas no cotidiano."
+      },
+      {
+        "id": "9l7cpiXvriA",
+        "titulo": "Comunicação Alternativa: Primeiros Passos (Prancha)",
+        "categoria": "Pranchas",
+        "desc": "Orientações iniciais para começar a construir e aplicar pranchas de comunicação."
+      },
+      {
+        "id": "iHLFmxi3qEM",
+        "titulo": "Comunicação Alternativa na Escola: Baixa Tecnologia",
+        "categoria": "Baixa Tecnologia",
+        "desc": "Recursos acessíveis e de baixo custo para promover participação imediata em sala de aula."
+      },
+      {
+        "id": "yK4sIysolrU",
+        "titulo": "Comunicação Alternativa na Escola: Alta Tecnologia",
+        "categoria": "Alta Tecnologia",
+        "desc": "Uso de dispositivos eletrônicos, aplicativos e sistemas digitais de comunicação."
+      },
+      {
+        "id": "TdEKGuhzNgg",
+        "titulo": "Comunicação Alternativa com Computador",
+        "categoria": "Alta Tecnologia",
+        "desc": "Estratégias e recursos para mediação comunicativa utilizando computadores."
+      },
+      {
+        "id": "pVhW9Jia8B4",
+        "titulo": "Comunicação Alternativa: Uso de Tablets",
+        "categoria": "Alta Tecnologia",
+        "desc": "Como incorporar tablets e aplicativos acessíveis na rotina pedagógica."
+      },
+      {
+        "id": "77QQny0BmqU",
+        "titulo": "Como utilizar o software Prancha Fácil",
+        "categoria": "Softwares & Portais",
+        "desc": "Tutorial passo a passo para criação de pranchas digitais com o Prancha Fácil."
+      },
+      {
+        "id": "7XVNIBjmIKg",
+        "titulo": "Como utilizar o Portal ARASAAC",
+        "categoria": "Softwares & Portais",
+        "desc": "Navegação e download gratuito de pictogramas e materiais no Portal ARASAAC."
+      },
+      {
+        "id": "Nur12zHeO-E",
+        "titulo": "Como utilizar o Picto4me",
+        "categoria": "Softwares & Portais",
+        "desc": "Criação colaborativa de pranchas de comunicação com pictogramas no Picto4me."
+      }
     ]
   },
   "publicacoesModelos": [
