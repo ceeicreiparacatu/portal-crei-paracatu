@@ -1,4 +1,4 @@
-// Atualizado pelo Painel Administrativo CREI Paracatu em 15/12/2026, 19:59:40
+// Atualizado pelo Painel Administrativo CREI Paracatu em 15/12/2026, 20:02:23
 window.CREI_DATA = {
   "meta": {
     "versao": "2.0",
