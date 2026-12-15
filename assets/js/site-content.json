@@ -403,6 +403,18 @@
     ],
     "videos": [
       {
+        "id": "4zPQeQwHDD4th6OV",
+        "titulo": "Novo Vídeo de Tecnologia Assistiva",
+        "categoria": "Fundamentos",
+        "desc": "Descrição breve do vídeo."
+      },
+      {
+        "id": "Ow2hXWufVE0",
+        "titulo": "Novo Vídeo de Tecnologia Assistiva",
+        "categoria": "Fundamentos",
+        "desc": "Descrição breve do vídeo."
+      },
+      {
         "id": "Ow2hXWufVE0",
         "titulo": "O que é Comunicação Alternativa",
         "categoria": "Fundamentos",
