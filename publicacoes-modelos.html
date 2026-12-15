@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publicações e Modelos de Documentos — CREI Paracatu</title>
+  <meta name="description" content="Biblioteca técnica com pareceres, guias de adaptação curricular, formulários de avaliação funcional e roteiros de PEI/PDI.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="conteudo-principal">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Caminho de navegação">
+          <a href="index.html">Início</a>
+          <span aria-hidden="true">/</span>
+          <a href="conceitos-legislacoes.html">Conceitos e Legislações</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Publicações e Modelos de Documentos</span>
+        </nav>
+        <h1 class="page-hero__title">Publicações e Modelos de Documentos</h1>
+        <p class="page-hero__desc">
+          Biblioteca em PDF com pareceres, guias de adaptação curricular, formulários de avaliação funcional, roteiros de Plano Educacional Individualizado (PEI/PDI) e minutas de encaminhamento intersetorial para uso e adaptação institucional.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-toolbar">
+          <div class="search-input-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="docs-search" class="search-input" placeholder="Buscar publicação ou modelo..." aria-label="Buscar documentos">
+          </div>
+
+          <div class="pill-group" role="group" aria-label="Filtrar por tipo">
+            <button type="button" class="pill-btn is-active" data-doc-filter="Todos">Todos</button>
+            <button type="button" class="pill-btn" data-doc-filter="Publicações">Publicações</button>
+            <button type="button" class="pill-btn" data-doc-filter="Modelos de Documentos">Modelos de Documentos</button>
+          </div>
+        </div>
+
+        <div class="grid grid--3" id="docs-grid" aria-live="polite"></div>
+
+        <div class="cta-banner" style="margin-top: 48px;">
+          <div>
+            <h3>Precisa de um documento ou modelo específico para sua escola?</h3>
+            <p>Nossa biblioteca está em atualização contínua. Caso precise de pareceres, minutas ou roteiros de PDI/PEI imediatamente, solicite diretamente à equipe do CREI Paracatu.</p>
+          </div>
+          <a href="equipe-contato.html" class="btn btn--accent">Solicitar ao CREI</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tecnologias Assistivas — CREI Paracatu</title>
+  <meta name="description" content="Prancha de Comunicação Assistiva em PDF e videoteca de Comunicação Alternativa organizada pela terapeuta ocupacional Miryam Pelosi.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="conteudo-principal">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Caminho de navegação">
+          <a href="index.html">Início</a>
+          <span aria-hidden="true">/</span>
+          <a href="comunidade.html">Comunidade</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Tecnologias Assistivas</span>
+        </nav>
+        <h1 class="page-hero__title">Tecnologias Assistivas</h1>
+        <p class="page-hero__desc">
+          Materiais em PDF e videoteca selecionada sobre Comunicação Aumentativa e Alternativa (CAA), recursos de baixa e alta tecnologia, softwares gratuitos e portais de pictogramas para ampliar a autonomia dos estudantes.
+        </p>
+      </div>
+    </section>
+
+    <!-- Seção PDF Prancha de Comunicação -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="pdf-showcase reveal" id="ta-pdf-mount">
+          <div class="pdf-showcase__info">
+            <span class="badge badge--accent" style="align-self: flex-start;">Texto em Formato PDF</span>
+            <h2 style="font-size: 1.75rem;">Prancha de Comunicação Assistiva</h2>
+            <p>
+              Acesse e imprima a <strong>PRANCHA DE COMUNICAÇÃO.pdf</strong> — recurso prático de baixa tecnologia para favorecer a expressão, a interação e a participação de estudantes com necessidades complexas de comunicação.
+            </p>
+            <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top: 6px;">
+              <a href="https://drive.google.com/file/d/1y0LlsVcZFVFwLiRYD-lHyYSwVDtO6gRL/view" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                Abrir / Baixar PDF ↗
+              </a>
+            </div>
+          </div>
+          <div class="pdf-showcase__embed">
+            <iframe
+              src="https://drive.google.com/file/d/1y0LlsVcZFVFwLiRYD-lHyYSwVDtO6gRL/preview"
+              title="Visualização do arquivo PRANCHA DE COMUNICAÇÃO.pdf"
+              loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Videoteca Miryam Pelosi -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy">
+            <span class="badge badge--sage">Videoteca Curada · 11 Vídeos</span>
+            <h2 class="section-head__title">Vídeos sobre Tecnologias Assistivas</h2>
+            <p>
+              Acervo organizado pela terapeuta ocupacional <strong>Miryam Pelosi</strong>, reunindo orientações práticas sobre Comunicação Alternativa na escola, pranchas, tablets, computadores, Prancha Fácil, Portal ARASAAC e Picto4me.
+            </p>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <a href="https://www.youtube.com/@MiryamPelosi" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">Canal @MiryamPelosi ↗</a>
+            <a href="https://www.youtube.com/c/ManualdaBrincadeira" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">Manual da Brincadeira ↗</a>
+          </div>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="search-input-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="ta-search" class="search-input" placeholder="Buscar vídeo (ex: ARASAAC, tablet, prancha, Picto4me)..." aria-label="Buscar vídeos de tecnologia assistiva">
+          </div>
+          <div class="pill-group" id="ta-filters" role="group" aria-label="Filtrar vídeos por categoria"></div>
+        </div>
+
+        <div class="grid grid--3" id="ta-video-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

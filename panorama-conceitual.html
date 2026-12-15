@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panorama Conceitual — CREI Paracatu</title>
+  <meta name="description" content="Glossário A-Z com definições fundamentais sobre Educação Inclusiva, AEE, PEI, PAEE, TEA, Libras e Tecnologia Assistiva.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="conteudo-principal">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Caminho de navegação">
+          <a href="index.html">Início</a>
+          <span aria-hidden="true">/</span>
+          <a href="conceitos-legislacoes.html">Conceitos e Legislações</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Panorama Conceitual</span>
+        </nav>
+        <h1 class="page-hero__title">Panorama Conceitual</h1>
+        <p class="page-hero__desc">
+          Glossário interativo de A a Z com definições-chave sobre inclusão, acessibilidade e Atendimento Educacional Especializado aplicadas à realidade das redes públicas mineiras.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-toolbar">
+          <div class="search-input-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="glossary-search" class="search-input" placeholder="Buscar conceito ou sigla (ex: AEE, PEI, TEA, Libras)..." aria-label="Buscar conceito no glossário">
+          </div>
+          <span id="glossary-count" class="badge badge--neutral" aria-live="polite"></span>
+        </div>
+
+        <div class="alpha-bar" id="alpha-bar" role="group" aria-label="Filtrar por letra inicial"></div>
+
+        <div class="grid grid--2" id="glossary-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

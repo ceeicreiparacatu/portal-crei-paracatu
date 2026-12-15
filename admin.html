@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel Administrativo Visual — CREI Paracatu</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body class="admin-body">
+
+  <!-- ======================================================================
+       TELA DE LOGIN COM PRIVILÉGIOS ADMINISTRATIVOS
+       ====================================================================== -->
+  <section class="login-screen" id="login-screen">
+    <div class="login-card">
+      <div class="login-brand">
+        <img src="assets/images/logo-crei.svg" alt="CREI Paracatu" width="48" height="48">
+        <div>
+          <h1>Painel Administrativo</h1>
+          <p>CREI Paracatu · Editor Visual em Blocos</p>
+        </div>
+      </div>
+
+      <div class="auth-tabs" role="tablist">
+        <button type="button" class="auth-tab is-active" data-auth-tab="cloud" role="tab" aria-selected="true">
+          Publicação na Nuvem (GitHub)
+        </button>
+        <button type="button" class="auth-tab" data-auth-tab="local" role="tab" aria-selected="false">
+          Acesso Local / Senha
+        </button>
+      </div>
+
+      <!-- Aba 1: Login com Privilégios Reais na Hospedagem (GitHub API) -->
+      <form id="cloud-login-form" class="auth-panel is-active">
+        <div class="info-box">
+          <strong>Privilégio real no site hospedado:</strong> valide seu Token Administrativo do GitHub (<em>Fine-Grained PAT</em>). Ao clicar em <em>Publicar</em>, o site no GitHub Pages, Netlify, Vercel ou Cloudflare Pages atualiza automaticamente — sem programar!
+        </div>
+
+        <div class="field-grid">
+          <div class="field">
+            <label for="gh-owner">Usuário ou Organização (GitHub)</label>
+            <input type="text" id="gh-owner" placeholder="ex: creiparacatu" required>
+          </div>
+          <div class="field">
+            <label for="gh-repo">Nome do Repositório</label>
+            <input type="text" id="gh-repo" placeholder="ex: portal-crei-paracatu" required>
+          </div>
+        </div>
+
+        <div class="field-grid">
+          <div class="field">
+            <label for="gh-branch">Branch principal</label>
+            <input type="text" id="gh-branch" value="main" required>
+          </div>
+          <div class="field">
+            <label for="gh-basepath">Subpasta (se houver)</label>
+            <input type="text" id="gh-basepath" placeholder="Deixe vazio se na raiz">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="gh-token">Token Administrativo (GitHub PAT)</label>
+          <input type="password" id="gh-token" placeholder="github_pat_..." required autocomplete="off">
+          <span class="field-help">O token fica salvo apenas nesta sessão do navegador e é validado diretamente na API do GitHub.</span>
+        </div>
+
+        <div id="cloud-login-error" class="info-box info-box--warn" style="display:none;"></div>
+
+        <button type="submit" class="adm-btn adm-btn--primary" style="width:100%; padding: 12px;">
+          Entrar com Privilégio de Publicação
+        </button>
+      </form>
+
+      <!-- Aba 2: Login por Senha Local (SHA-256) -->
+      <form id="local-login-form" class="auth-panel">
+        <div class="info-box">
+          <strong>Modo Edição &amp; Pré-visualização:</strong> ideal para editar em blocos, testar visualmente no site e exportar o arquivo atualizado ou conectar à hospedagem depois.<br>
+          Senha inicial padrão: <code>crei2026</code> (altere na aba <em>Segurança &amp; Publicação</em>).
+        </div>
+
+        <div class="field">
+          <label for="local-password">Senha Administrativa</label>
+          <input type="password" id="local-password" placeholder="Digite a senha administrativa" required>
+        </div>
+
+        <div id="local-login-error" class="info-box info-box--warn" style="display:none;"></div>
+
+        <button type="submit" class="adm-btn adm-btn--primary" style="width:100%; padding: 12px;">
+          Entrar no Editor Visual
+        </button>
+      </form>
+
+      <div style="margin-top: 18px; text-align: center;">
+        <a href="index.html" style="font-size: 0.85rem; color: var(--adm-brand); font-weight: 700; text-decoration: none;">
+          ← Voltar para o site público
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       PAINEL ADMINISTRATIVO COMPLETO
+       ====================================================================== -->
+  <div class="admin-shell" id="admin-shell">
+    <aside class="admin-sidebar" id="admin-sidebar">
+      <div class="sidebar-brand">
+        <img src="assets/images/logo-crei.svg" alt="" width="38" height="38">
+        <div>
+          <strong>CREI Studio</strong>
+          <span>CMS Visual em Blocos</span>
+        </div>
+      </div>
+
+      <div class="sidebar-group-label">Construção Visual</div>
+      <ul class="sidebar-nav">
+        <li><button type="button" class="sidebar-btn is-active" data-view="blocos">🧱 Blocos das Páginas</button></li>
+        <li><button type="button" class="sidebar-btn" data-view="identidade">🏠 Capa, Cores e Contato</button></li>
+      </ul>
+
+      <div class="sidebar-group-label">Acervos do Portal</div>
+      <ul class="sidebar-nav">
+        <li><button type="button" class="sidebar-btn" data-view="cursos">🎓 Formação Continuada</button></li>
+        <li><button type="button" class="sidebar-btn" data-view="documentos">📄 Publicações e Modelos</button></li>
+        <li><button type="button" class="sidebar-btn" data-view="boas-praticas">⭐ Boas Práticas</button></li>
+        <li><button type="button" class="sidebar-btn" data-view="pnld">📚 Recursos (PNLD 2026)</button></li>
+        <li><button type="button" class="sidebar-btn" data-view="assistivas">♿ Tecnologias Assistivas</button></li>
+        <li><button type="button" class="sidebar-btn" data-view="marco-legal">⚖️ Marco Legal</button></li>
+        <li><button type="button" class="sidebar-btn" data-view="glossario">📖 Glossário A–Z</button></li>
+        <li><button type="button" class="sidebar-btn" data-view="equipe">👥 Equipe CREI e SAI</button></li>
+      </ul>
+
+      <div class="sidebar-group-label">Hospedagem &amp; Controle</div>
+      <ul class="sidebar-nav">
+        <li><button type="button" class="sidebar-btn" data-view="publicacao">🔐 Segurança &amp; Publicação</button></li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <a href="index.html?preview=1" target="_blank" class="adm-btn adm-btn--outline" style="width:100%; background: rgba(255,255,255,0.1); color:#fff; border-color: rgba(255,255,255,0.22);">
+          Abrir Prévia em Nova Aba ↗
+        </a>
+        <button type="button" id="logout-btn" class="adm-btn adm-btn--danger" style="width:100%;">
+          Encerrar Sessão Admin
+        </button>
+      </div>
+    </aside>
+
+    <div class="admin-main">
+      <!-- Barra Superior -->
+      <header class="admin-topbar">
+        <div class="topbar-status">
+          <button type="button" class="adm-btn adm-btn--outline adm-btn--sm mobile-sidebar-toggle" id="sidebar-toggle-btn">☰ Menu</button>
+          <span class="status-pill" id="privilege-badge">Modo Local</span>
+          <span class="status-pill status-pill--dirty" id="dirty-badge" style="display:none;">Alterações não publicadas</span>
+        </div>
+
+        <div class="topbar-actions">
+          <button type="button" class="adm-btn adm-btn--outline adm-btn--sm" id="btn-save-draft">
+            Salvar Rascunho
+          </button>
+          <button type="button" class="adm-btn adm-btn--outline adm-btn--sm" id="btn-export-json">
+            Baixar Arquivo Atualizado
+          </button>
+          <button type="button" class="adm-btn adm-btn--success adm-btn--sm" id="btn-publish-cloud">
+            🚀 Publicar no Site ao Vivo
+          </button>
+        </div>
+      </header>
+
+      <main class="admin-content">
+
+        <!-- 1. EDITOR VISUAL EM BLOCOS -->
+        <section class="section-view is-active" id="view-blocos">
+          <div class="view-header">
+            <div>
+              <h2>Editor Visual em Blocos</h2>
+              <p>Escolha qualquer página do portal, adicione blocos com 1 clique, arraste para reordenar e visualize o resultado em tempo real.</p>
+            </div>
+            <div class="field" style="margin:0; min-width: 280px;">
+              <label for="page-selector">Página sendo editada</label>
+              <select id="page-selector">
+                <option value="index.html">Início (index.html)</option>
+                <option value="conceitos-legislacoes.html">Conceitos e Legislações</option>
+                <option value="marco-legal.html">Marco Legal</option>
+                <option value="panorama-conceitual.html">Panorama Conceitual (Glossário)</option>
+                <option value="publicacoes-modelos.html">Publicações e Modelos</option>
+                <option value="formacao-continuada.html">Formação Continuada</option>
+                <option value="comunidade.html">Comunidade</option>
+                <option value="recursos-didaticos.html">Recursos Didáticos (PNLD 2026)</option>
+                <option value="tecnologias-assistivas.html">Tecnologias Assistivas</option>
+                <option value="boas-praticas.html">Boas Práticas</option>
+                <option value="equipe-contato.html">Equipe e Contato</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="adm-card">
+            <h3>➕ Adicionar Novo Bloco Visual</h3>
+            <div class="block-palette" id="block-palette">
+              <button type="button" class="palette-item" data-add-block="aviso">
+                <strong>📢 Aviso / Comunicado</strong>
+                <span>Faixa destacada com botão</span>
+              </button>
+              <button type="button" class="palette-item" data-add-block="texto">
+                <strong>📝 Texto Editorial</strong>
+                <span>Título, parágrafos e citação</span>
+              </button>
+              <button type="button" class="palette-item" data-add-block="cards">
+                <strong>🃏 Grade de Cards</strong>
+                <span>2 ou 3 colunas com links</span>
+              </button>
+              <button type="button" class="palette-item" data-add-block="imagem-texto">
+                <strong>🖼️ Imagem + Texto</strong>
+                <span>Foto ao lado do conteúdo</span>
+              </button>
+              <button type="button" class="palette-item" data-add-block="pdf">
+                <strong>📄 Documento / PDF</strong>
+                <span>Leitor Google Drive embutido</span>
+              </button>
+              <button type="button" class="palette-item" data-add-block="video">
+                <strong>🎬 Vídeo do YouTube</strong>
+                <span>Player responsivo incorporado</span>
+              </button>
+              <button type="button" class="palette-item" data-add-block="cta">
+                <strong>🎯 Banner Chamada (CTA)</strong>
+                <span>Faixa institucional com ação</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="adm-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:14px;">
+              <h3 style="margin:0;">Blocos Adicionados nesta Página</h3>
+              <span class="field-help">Dica: arraste pela barra cinza ou use ↑ / ↓ para reordenar.</span>
+            </div>
+            <div class="block-list" id="blocks-container"></div>
+          </div>
+
+          <div class="preview-frame-shell">
+            <div class="preview-toolbar">
+              <strong>👁️ Pré-visualização ao Vivo da Página</strong>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button type="button" class="adm-btn adm-btn--outline adm-btn--sm" data-preview-size="desktop">Desktop</button>
+                <button type="button" class="adm-btn adm-btn--outline adm-btn--sm" data-preview-size="tablet">Tablet</button>
+                <button type="button" class="adm-btn adm-btn--outline adm-btn--sm" data-preview-size="mobile">Celular</button>
+                <button type="button" class="adm-btn adm-btn--primary adm-btn--sm" id="btn-refresh-preview">Atualizar Prévia</button>
+              </div>
+            </div>
+            <div class="preview-viewport-wrap">
+              <iframe id="live-preview-iframe" class="preview-iframe" title="Pré-visualização ao vivo do site"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. IDENTIDADE, CAPA E CORES -->
+        <section class="section-view" id="view-identidade">
+          <div class="view-header">
+            <div>
+              <h2>Capa Inicial, Cores e Dados Institucionais</h2>
+              <p>Personalize o texto principal do site, imagem de destaque, paleta visual e informações de contato do rodapé.</p>
+            </div>
+          </div>
+          <div id="identidade-form-mount"></div>
+        </section>
+
+        <!-- 3. FORMAÇÃO CONTINUADA (CURSOS) -->
+        <section class="section-view" id="view-cursos">
+          <div class="view-header">
+            <div>
+              <h2>Formação Continuada (Cursos e Oficinas)</h2>
+              <p>Atualize datas do Curso PDI ou adicione novas turmas, webinários e trilhas formativas.</p>
+            </div>
+            <button type="button" class="adm-btn adm-btn--primary" id="btn-add-curso">+ Novo Curso</button>
+          </div>
+          <div id="cursos-crud-mount"></div>
+        </section>
+
+        <!-- 4. PUBLICAÇÕES E MODELOS -->
+        <section class="section-view" id="view-documentos">
+          <div class="view-header">
+            <div>
+              <h2>Publicações e Modelos de Documentos</h2>
+              <p>Adicione PDFs, pareceres, roteiros de PDI/PEI e minutas colando diretamente o link do Google Drive.</p>
+            </div>
+            <button type="button" class="adm-btn adm-btn--primary" id="btn-add-doc">+ Nova Publicação / Modelo</button>
+          </div>
+          <div id="docs-crud-mount"></div>
+        </section>
+
+        <!-- 5. BOAS PRÁTICAS -->
+        <section class="section-view" id="view-boas-praticas">
+          <div class="view-header">
+            <div>
+              <h2>Boas Práticas das Escolas</h2>
+              <p>Publique relatos reais, projetos inclusivos e experiências exitosas da rede pública.</p>
+            </div>
+            <button type="button" class="adm-btn adm-btn--primary" id="btn-add-bp">+ Nova Boa Prática</button>
+          </div>
+          <div id="bp-crud-mount"></div>
+        </section>
+
+        <!-- 6. PNLD 2026 -->
+        <section class="section-view" id="view-pnld">
+          <div class="view-header">
+            <div>
+              <h2>Recursos Didáticos (PNLD 2026)</h2>
+              <p>Gerencie áreas do conhecimento, imagens de capa e links dos catálogos de obras aprovadas.</p>
+            </div>
+            <button type="button" class="adm-btn adm-btn--primary" id="btn-add-pnld">+ Nova Área / Catálogo</button>
+          </div>
+          <div id="pnld-crud-mount"></div>
+        </section>
+
+        <!-- 7. TECNOLOGIAS ASSISTIVAS -->
+        <section class="section-view" id="view-assistivas">
+          <div class="view-header">
+            <div>
+              <h2>Tecnologias Assistivas (PDF e Vídeos)</h2>
+              <p>Edite o documento PDF principal e adicione vídeos do YouTube colando apenas o link normal do vídeo.</p>
+            </div>
+            <button type="button" class="adm-btn adm-btn--primary" id="btn-add-video">+ Novo Vídeo</button>
+          </div>
+          <div id="assistivas-crud-mount"></div>
+        </section>
+
+        <!-- 8. MARCO LEGAL -->
+        <section class="section-view" id="view-marco-legal">
+          <div class="view-header">
+            <div>
+              <h2>Marco Legal (Linha do Tempo)</h2>
+              <p>Adicione leis federais, decretos ou novas resoluções da SEE/MG na linha do tempo interativa.</p>
+            </div>
+            <button type="button" class="adm-btn adm-btn--primary" id="btn-add-lei">+ Novo Marco Legal</button>
+          </div>
+          <div id="marco-crud-mount"></div>
+        </section>
+
+        <!-- 9. GLOSSÁRIO A-Z -->
+        <section class="section-view" id="view-glossario">
+          <div class="view-header">
+            <div>
+              <h2>Panorama Conceitual (Glossário A–Z)</h2>
+              <p>Cadastre e atualize siglas e conceitos fundamentais da Educação Especial e Inclusiva.</p>
+            </div>
+            <button type="button" class="adm-btn adm-btn--primary" id="btn-add-termo">+ Novo Conceito</button>
+          </div>
+          <div id="glossario-crud-mount"></div>
+        </section>
+
+        <!-- 10. EQUIPE -->
+        <section class="section-view" id="view-equipe">
+          <div class="view-header">
+            <div>
+              <h2>Equipe CREI Paracatu &amp; Equipe SAI</h2>
+              <p>Gerencie nomes, cargos e e-mails institucionais exibidos na página de Equipe e Contato.</p>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <button type="button" class="adm-btn adm-btn--primary" id="btn-add-crei">+ Integrante CREI</button>
+              <button type="button" class="adm-btn adm-btn--accent" id="btn-add-sai">+ Integrante SAI</button>
+            </div>
+          </div>
+          <div id="equipe-crud-mount"></div>
+        </section>
+
+        <!-- 11. SEGURANÇA, PRIVILÉGIOS & PUBLICAÇÃO -->
+        <section class="section-view" id="view-publicacao">
+          <div class="view-header">
+            <div>
+              <h2>Segurança, Privilégios e Publicação na Hospedagem</h2>
+              <p>Conecte este painel ao repositório do site para publicar mudanças ao vivo com 1 clique, altere a senha local ou faça backups.</p>
+            </div>
+          </div>
+          <div id="publicacao-mount"></div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <div class="adm-toast" id="adm-toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>
