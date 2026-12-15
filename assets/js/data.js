@@ -1,4 +1,4 @@
-// Atualizado pelo Painel Administrativo CREI Paracatu em 15/12/2026, 20:06:45
+// Atualizado pelo Painel Administrativo CREI Paracatu em 15/12/2026, 20:09:07
 window.CREI_DATA = {
   "meta": {
     "versao": "2.0",
@@ -522,15 +522,15 @@ window.CREI_DATA = {
       "destaque": true
     },
     {
-      "nome": "Cíntia Afonso Elias",
+      "nome": "Vaneide ",
       "cargo": "Psicóloga",
-      "iniciais": "CE",
+      "iniciais": "VV",
       "email": "cintia.elias@educacao.mg.gov.br"
     },
     {
-      "nome": "Maria do Carmo Luiz",
+      "nome": "Eliane ",
       "cargo": "Professora de Educação Básica",
-      "iniciais": "ML",
+      "iniciais": "EE",
       "email": "maria.carmoluiz@educacao.mg.gov.br"
     },
     {
@@ -558,12 +558,6 @@ window.CREI_DATA = {
       "cargo": "Equipe SAI da SRE Paracatu",
       "iniciais": "RO",
       "email": "roseni.oliveira.silva@educacao.mg.gov.br"
-    },
-    {
-      "nome": "Valquíria Aparecida",
-      "cargo": "Equipe SAI da SRE Paracatu",
-      "iniciais": "VA",
-      "email": "valquiria.aparecida.barbosa@educacao.mg.gov.br"
     }
   ]
 };
