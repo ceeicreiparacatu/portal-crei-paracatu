@@ -1,4 +1,4 @@
-// Atualizado pelo Painel Administrativo CREI Paracatu em 15/12/2026, 20:04:07
+// Atualizado pelo Painel Administrativo CREI Paracatu em 15/12/2026, 20:05:42
 window.CREI_DATA = {
   "meta": {
     "versao": "2.0",
@@ -344,7 +344,7 @@ window.CREI_DATA = {
     {
       "area": "Linguagens",
       "subtitulo": "Obras aprovadas · PNLD Ensino Médio 2026",
-      "imagem": "assets/images/pnld-linguagens.png",
+      "imagem": "assets/images/uploads/img-1797375932170-piafexcapa.jpg",
       "url": "https://docs.google.com/document/d/e/2PACX-1vRRqr7u5SojjO8GR4-FJCd6RwxICC4CPT7OAceCBh9HWlukWE_AMr1xPfzbi2NQDP0bAd6_T3j8Rml1/pub"
     },
     {
