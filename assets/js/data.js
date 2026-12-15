@@ -1,4 +1,4 @@
-// Atualizado pelo Painel Administrativo CREI Paracatu em 15/12/2026, 20:09:07
+// Atualizado pelo Painel Administrativo CREI Paracatu em 15/12/2026, 20:11:54
 window.CREI_DATA = {
   "meta": {
     "versao": "2.0",
@@ -403,6 +403,18 @@ window.CREI_DATA = {
       }
     ],
     "videos": [
+      {
+        "id": "4zPQeQwHDD4th6OV",
+        "titulo": "Novo Vídeo de Tecnologia Assistiva",
+        "categoria": "Fundamentos",
+        "desc": "Descrição breve do vídeo."
+      },
+      {
+        "id": "Ow2hXWufVE0",
+        "titulo": "Novo Vídeo de Tecnologia Assistiva",
+        "categoria": "Fundamentos",
+        "desc": "Descrição breve do vídeo."
+      },
       {
         "id": "Ow2hXWufVE0",
         "titulo": "O que é Comunicação Alternativa",
