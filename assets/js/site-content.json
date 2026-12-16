@@ -1,7 +1,7 @@
 {
   "meta": {
     "versao": "2.0",
-    "atualizadoEm": "2026-12-15",
+    "atualizadoEm": "2026-12-16",
     "tema": {
       "corPrimaria": "#0B4F5C",
       "corDestaque": "#C86D2D"
@@ -19,7 +19,7 @@
     "local": "Escola Estadual Antônio Carlos",
     "endereco": "Praça Governador Magalhães Pinto, 59, Centro, Paracatu-MG, CEP 38600-164",
     "telefoneFixo": "(38) 3671-6025",
-    "celular": "(38) 9985-2055",
+    "celular": "(38) 988315457",
     "email": "ceei.creiparacatu@educacao.mg.gov.br",
     "formContatoUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd5m--C8nE_qRcvM-Tkoswd6A2639-1f3rr3uSCVhi9v-9mbg/viewform",
     "formContatoEmbed": "https://docs.google.com/forms/d/e/1FAIpQLSd5m--C8nE_qRcvM-Tkoswd6A2639-1f3rr3uSCVhi9v-9mbg/viewform?embedded=true",
