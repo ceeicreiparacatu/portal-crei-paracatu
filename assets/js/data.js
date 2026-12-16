@@ -1,4 +1,4 @@
-// Atualizado pelo Painel Administrativo CREI Paracatu em 15/12/2026, 21:10:38
+// Atualizado pelo Painel Administrativo CREI Paracatu em 15/12/2026, 22:06:11
 window.CREI_DATA = {
   "meta": {
     "versao": "2.0",
@@ -403,12 +403,6 @@ window.CREI_DATA = {
       }
     ],
     "videos": [
-      {
-        "id": "https://www.youtube.com/watch?v=MrFPNQPQVYE",
-        "titulo": "Novo Vídeo de Tecnologia Assistiva",
-        "categoria": "Fundamentos",
-        "desc": "Descrição breve do vídeo."
-      },
       {
         "id": "Ow2hXWufVE0",
         "titulo": "Novo Vídeo de Tecnologia Assistiva",
