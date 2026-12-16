@@ -403,12 +403,6 @@
     ],
     "videos": [
       {
-        "id": "https://www.youtube.com/watch?v=MrFPNQPQVYE",
-        "titulo": "Novo Vídeo de Tecnologia Assistiva",
-        "categoria": "Fundamentos",
-        "desc": "Descrição breve do vídeo."
-      },
-      {
         "id": "Ow2hXWufVE0",
         "titulo": "Novo Vídeo de Tecnologia Assistiva",
         "categoria": "Fundamentos",
